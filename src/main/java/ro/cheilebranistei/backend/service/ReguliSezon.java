@@ -24,7 +24,9 @@ public final class ReguliSezon {
     public static final int CAMERE = 7;
     public static final int PRET_CAMERA = 250;
     public static final int PRET_CASA = 3000;
-    public static final int PACHET_CRACIUN = 8000;
+    /** Oferta de iarnă pentru toți: PRET_CASA − 500 = 2.500 RON/noapte (nopțile de Crăciun au pachetul lor). */
+    public static final int REDUCERE_IARNA = 500;
+    public static final int PACHET_CRACIUN = 7000;
     public static final int MIN_NOPTI_IARNA = 2;
     public static final int MIN_NOPTI_CRACIUN = 3;
 
@@ -106,6 +108,7 @@ public final class ReguliSezon {
         m.put("craciun", Map.of("start", "12-23", "sfarsit", "12-27"));
         m.put("pretCamera", PRET_CAMERA);
         m.put("pretCasa", PRET_CASA);
+        m.put("reducereIarna", REDUCERE_IARNA);
         m.put("pachetCraciun", PACHET_CRACIUN);
         m.put("minNoptiIarna", MIN_NOPTI_IARNA);
         m.put("minNoptiCraciun", MIN_NOPTI_CRACIUN);
