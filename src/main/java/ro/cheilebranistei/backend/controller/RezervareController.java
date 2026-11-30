@@ -162,7 +162,7 @@ public class RezervareController {
         }
         if (lipsa) {
             String msg = iarna
-                ? "Ne pare rău, casa nu este liberă integral în perioada selectată. Iarna se închiriază doar toată casa."
+                ? "Ne pare rău, cele 7 camere nu sunt toate libere în perioada selectată. Iarna se închiriază doar toate cele 7 camere împreună."
                 : camereLibere <= 0
                     ? "Ne pare rău, pensiunea este complet rezervată în perioada selectată."
                     : "Ne pare rău, nu avem suficiente camere. Putem caza maximum "

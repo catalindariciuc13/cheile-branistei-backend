@@ -96,7 +96,7 @@ public final class ReguliSezon {
             return "În perioada Crăciunului (23 – 27 decembrie) se poate rezerva minim " + MIN_NOPTI_CRACIUN + " nopți.";
         }
         if (iarna && nopti < MIN_NOPTI_IARNA) {
-            return "Iarna se închiriază toată casa, pentru minim " + MIN_NOPTI_IARNA + " nopți.";
+            return "Iarna se închiriază toate cele 7 camere împreună, pentru minim " + MIN_NOPTI_IARNA + " nopți.";
         }
         return null;
     }
